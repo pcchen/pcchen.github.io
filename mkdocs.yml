@@ -43,5 +43,6 @@ nav:
   # - Teaching:
   #   - General Physics A (II): teaching/11420PHYS114402.md
   # - 11420PHYS114402: teaching/11420PHYS114402.md
-  - Statistical Mechanics (II): teaching/11510PHYS522000.md
-  - Condensed Matter Seminar (I): teaching/11510PHYS595001.md
+  # - Statistical Mechanics (II): teaching/11510PHYS522000.md
+  # - Condensed Matter Seminar (I): teaching/11510PHYS595001.md
+  - Statistical Mechanics (I): teaching/11520PHYS521000.md
